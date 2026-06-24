@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AD Financial Consult — Funding, Advisory & Growth for Ghanaian Enterprise</title>
+  <meta name="description" content="AD Financial Consult provides funding, business advisory, asset financing and market access for SMEs across Ghana — with a focus on the oil palm value chain, poultry and agribusiness." />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="theme-dark">
+
+  <div class="cursor" id="cursor"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scrollbar" id="scrollbar"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" data-cursor="link">
+        <img src="assets/images/logo.png" alt="AD Financial Consult" />
+        <span><strong>AD</strong>Financial Consult</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#about" data-cursor="link">About</a>
+        <a href="#services" data-cursor="link">Services</a>
+        <a href="#approach" data-cursor="link">Approach</a>
+        <a href="#clients" data-cursor="link">Clients</a>
+        <a href="#team" data-cursor="link">Team</a>
+        <a href="#gallery" data-cursor="link">Field</a>
+      </nav>
+      <a href="#contact" class="nav__cta" data-cursor="magnet">
+        <span>Book a call</span>
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="nav__burger" aria-label="Menu" id="burger">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="mesh" aria-hidden="true">
+      <div class="mesh__blob mesh__blob--a"></div>
+      <div class="mesh__blob mesh__blob--b"></div>
+      <div class="mesh__blob mesh__blob--c"></div>
+      <div class="mesh__grid"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <h1 class="hero__title">
+          <span class="line"><span>Funding the businesses</span></span>
+          <span class="line"><span>that <em>grow</em> Ghana.</span></span>
+        </h1>
+
+        <p class="hero__sub">
+          Advisory, asset financing, market access, and affordable loan facilitation &mdash;
+          built around the producers, processors and rural banks driving the real economy.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary" data-cursor="magnet">
+            <span>Book a consultation</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#services" class="btn btn--ghost" data-cursor="link">
+            <span>What we do</span>
+          </a>
+        </div>
+
+        <div class="hero__trust">
+          <span>Trusted by</span>
+          <div class="trust__row">
+            <span>OPDAG</span>
+            <span>&middot;</span>
+            <span>Poultry Farmers Association</span>
+            <span>&middot;</span>
+            <span>Ahantaman Rural Bank</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated dashboard card -->
+      <div class="hero__visual">
+        <div class="dash" data-cursor="card">
+          <div class="dash__head">
+            <div class="dash__brand">
+              <img src="assets/images/logo.png" alt="" />
+              <div>
+                <strong>Portfolio Growth</strong>
+                <span>OPDAG &middot; Last 12 months</span>
+              </div>
+            </div>
+            <div class="dash__chip">
+              <svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 11l4-4 3 3 4-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              +38.2%
+            </div>
+          </div>
+
+          <div class="dash__metric">
+            <span class="dash__label">Disbursed (GHS)</span>
+            <span class="dash__value"><span id="dashCount">0</span><em>k</em></span>
+          </div>
+
+          <svg class="chart" viewBox="0 0 360 140" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#1e88c4"/>
+                <stop offset="100%" stop-color="#f29423"/>
+              </linearGradient>
+              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f29423" stop-opacity=".35"/>
+                <stop offset="100%" stop-color="#f29423" stop-opacity="0"/>
+              </linearGradient>
+              <pattern id="grid" width="30" height="28" patternUnits="userSpaceOnUse">
+                <path d="M30 0H0V28" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="360" height="140" fill="url(#grid)"/>
+            <path class="chart__area" d="M0 110 C 40 100, 70 95, 100 85 S 170 70, 200 55 S 280 35, 360 18 L 360 140 L 0 140 Z" fill="url(#areaGrad)"/>
+            <path class="chart__line" d="M0 110 C 40 100, 70 95, 100 85 S 170 70, 200 55 S 280 35, 360 18" fill="none" stroke="url(#lineGrad)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle class="chart__pt" cx="360" cy="18" r="5" fill="#f29423"/>
+            <circle class="chart__pt-pulse" cx="360" cy="18" r="5" fill="#f29423" opacity=".4"/>
+          </svg>
+
+          <div class="dash__bars">
+            <div class="bar"><span style="--h: 35%"></span><label>Q1</label></div>
+            <div class="bar"><span style="--h: 55%"></span><label>Q2</label></div>
+            <div class="bar"><span style="--h: 72%"></span><label>Q3</label></div>
+            <div class="bar bar--hi"><span style="--h: 92%"></span><label>Q4</label></div>
+          </div>
+        </div>
+
+        <div class="floater floater--1" data-cursor="card">
+          <div class="floater__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <strong>FDA-Approved</strong>
+            <span>Quality &amp; consumer trust</span>
+          </div>
+        </div>
+
+        <div class="floater floater--2" data-cursor="card">
+          <div class="floater__icon floater__icon--alt">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l9 5-9 5-9-5 9-5zm-9 9l9 5 9-5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <strong>6 Regions</strong>
+            <span>Active client coverage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#stats" class="hero__scroll" aria-label="Scroll" data-cursor="link">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ STATS BAND ============ -->
+  <section class="stats" id="stats">
+    <div class="container stats__grid">
+      <div class="stat reveal">
+        <div class="stat__num"><span data-count="6">0</span></div>
+        <div class="stat__label">Regions of Ghana reached</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num"><span data-count="70">0</span>%<em>+</em></div>
+        <div class="stat__label">Of Ghana&rsquo;s businesses are SMEs</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num"><span data-count="20">0</span><em>+ yrs</em></div>
+        <div class="stat__label">Combined advisory experience</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num"><span data-count="3">0</span></div>
+        <div class="stat__label">Sectors served (palm, poultry, rural finance)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Oil Palm Value Chain</span><i>&#9728;</i>
+      <span>Asset Financing</span><i>&#9728;</i>
+      <span>Affordable Loans</span><i>&#9728;</i>
+      <span>Bumper Sales &mdash; Local &amp; International</span><i>&#9728;</i>
+      <span>FDA-Approved Products</span><i>&#9728;</i>
+      <span>Poultry &amp; Agribusiness</span><i>&#9728;</i>
+      <span>Capacity Building</span><i>&#9728;</i>
+      <span>Monthly Performance Reviews</span><i>&#9728;</i>
+      <span>Oil Palm Value Chain</span><i>&#9728;</i>
+      <span>Asset Financing</span><i>&#9728;</i>
+      <span>Affordable Loans</span><i>&#9728;</i>
+      <span>Bumper Sales &mdash; Local &amp; International</span><i>&#9728;</i>
+      <span>FDA-Approved Products</span><i>&#9728;</i>
+      <span>Poultry &amp; Agribusiness</span><i>&#9728;</i>
+      <span>Capacity Building</span><i>&#9728;</i>
+      <span>Monthly Performance Reviews</span><i>&#9728;</i>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="container split">
+      <div class="split__media reveal">
+        <div class="frame">
+          <video autoplay muted loop playsinline poster="assets/images/session-juaben.jpg">
+            <source src="assets/videos/field-visit.mp4" type="video/mp4" />
+          </video>
+          <div class="frame__glow"></div>
+        </div>
+        <div class="frame__badge">
+          <span class="badge__dot"></span> In the field, with our clients
+        </div>
+      </div>
+
+      <div class="split__copy">
+        <span class="eyebrow reveal">About</span>
+        <h2 class="h2 reveal">A consulting firm built around <span class="serif"><em>real</em></span> Ghanaian enterprise.</h2>
+        <p class="lead reveal">
+          SMEs are the backbone of Ghana&rsquo;s economy &mdash; more than 70% of all businesses,
+          and the engine of jobs, output and progress. We exist to remove the financial and
+          operational frictions that keep them from scaling.
+        </p>
+
+        <div class="mv-grid">
+          <div class="mv reveal">
+            <div class="mv__icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+            <h3>Mission</h3>
+            <p>Provide business financial advice, assistance and guidance so our clients thrive in their environment.</p>
+          </div>
+          <div class="mv reveal">
+            <div class="mv__icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="currentColor" stroke-width="1.6"/></svg></div>
+            <h3>Vision</h3>
+            <p>Be the preferred consulting firm &mdash; delivering funding, investment, insurance and business plans that keep clients on top of the market.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES (BENTO) ============ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow reveal">What we do</span>
+        <h2 class="h2 reveal">Four pillars. <span class="serif"><em>One</em></span> outcome.</h2>
+        <p class="lead reveal">Each engagement is built around the core services below &mdash; tailored to where you sit in the value chain.</p>
+      </header>
+
+      <div class="bento">
+        <article class="bento__card bento__card--lead reveal" data-cursor="card">
+          <div class="bento__num">01</div>
+          <h3>Market opportunities <span>for bumper sales</span></h3>
+          <p>We find routes to market &mdash; local and international &mdash; so production always has a buyer waiting on the other side.</p>
+          <div class="bento__art">
+            <svg viewBox="0 0 200 120" fill="none">
+              <defs>
+                <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#f29423"/>
+                  <stop offset="100%" stop-color="#1e88c4"/>
+                </linearGradient>
+              </defs>
+              <circle cx="100" cy="60" r="48" stroke="url(#bg1)" stroke-width="1.5" fill="none"/>
+              <circle cx="100" cy="60" r="32" stroke="url(#bg1)" stroke-width="1" fill="none" opacity=".6"/>
+              <circle cx="100" cy="60" r="16" stroke="url(#bg1)" stroke-width="1" fill="none" opacity=".4"/>
+              <circle cx="100" cy="12" r="4" fill="#f29423"/>
+              <circle cx="148" cy="60" r="4" fill="#1e88c4"/>
+              <circle cx="100" cy="108" r="4" fill="#f29423"/>
+              <circle cx="52" cy="60" r="4" fill="#1e88c4"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="bento__card reveal" data-cursor="card">
+          <div class="bento__num">02</div>
+          <h3>Asset financing</h3>
+          <p>Equipment, machinery and the assets you need to scale operations sustainably.</p>
+          <div class="bento__bars">
+            <span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:55%"></span><span style="--h:85%"></span><span style="--h:70%"></span>
+          </div>
+        </article>
+
+        <article class="bento__card reveal" data-cursor="card">
+          <div class="bento__num">03</div>
+          <h3>FDA-approved quality</h3>
+          <p>Standards and compliance support so products earn consumer trust and reach more shelves.</p>
+          <div class="bento__seal">
+            <svg viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="40" r="32" stroke="currentColor" stroke-width="1.5" opacity=".25"/>
+              <circle cx="40" cy="40" r="32" stroke="#f29423" stroke-width="2" stroke-dasharray="40 200" stroke-linecap="round" class="seal__dash"/>
+              <path d="M28 41l8 8 16-18" stroke="#f29423" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="bento__card bento__card--wide reveal" data-cursor="card">
+          <div class="bento__num">04</div>
+          <h3>Affordable loan facilitation</h3>
+          <p>We engage financial institutions to secure loan facilities at rates that actually let clients do business.</p>
+          <div class="bento__rates">
+            <div><span>From</span><strong>12%</strong><em>p.a.</em></div>
+            <div class="bento__line">
+              <svg viewBox="0 0 240 40" preserveAspectRatio="none"><path d="M0 30 Q 60 5, 120 18 T 240 8" stroke="#1e88c4" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <div><span>Avg disbursement</span><strong>72h</strong></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ APPROACH (STICKY SCROLL) ============ -->
+  <section class="section approach" id="approach">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow reveal">How we work</span>
+        <h2 class="h2 reveal">From the first site visit to <span class="serif"><em>monthly</em></span> performance reviews.</h2>
+      </header>
+
+      <div class="story">
+        <aside class="story__rail">
+          <div class="story__sticky">
+            <div class="story__counter">
+              <span id="storyNum">01</span>
+              <small>/ 06</small>
+            </div>
+            <div class="story__progress"><span id="storyProgress"></span></div>
+            <div class="story__labels" id="storyLabels">
+              <span class="is-on">Site Visits</span>
+              <span>Diagnose</span>
+              <span>Formalise</span>
+              <span>Train</span>
+              <span>Fund</span>
+              <span>Review</span>
+            </div>
+          </div>
+        </aside>
+
+        <ol class="story__list">
+          <li class="story__step" data-step="1">
+            <h4>Site Visits</h4>
+            <p>We visit clients at their regional branches &mdash; on the farm, in the mill, on the shop floor. The work starts where the work is.</p>
+          </li>
+          <li class="story__step" data-step="2">
+            <h4>Diagnose challenges</h4>
+            <p>We surface the individual problems holding back production and growth, and write them down with the client.</p>
+          </li>
+          <li class="story__step" data-step="3">
+            <h4>Formalise the business</h4>
+            <p>We help members register at the Registrar-General&rsquo;s Department so they can access formal credit and contracts.</p>
+          </li>
+          <li class="story__step" data-step="4">
+            <h4>Capacity building</h4>
+            <p>Practical training that meets people where they are &mdash; bookkeeping, quality, sales and basic financial literacy.</p>
+          </li>
+          <li class="story__step" data-step="5">
+            <h4>Funding &amp; accounts</h4>
+            <p>We provide funding and manage deposits and withdrawals on the client&rsquo;s behalf, with transparent records.</p>
+          </li>
+          <li class="story__step" data-step="6">
+            <h4>Monthly performance review</h4>
+            <p>We assess progress every month so the plan keeps pace with reality &mdash; and small problems are caught early.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTS ============ -->
+  <section class="section clients" id="clients">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow reveal">Who we serve</span>
+        <h2 class="h2 reveal">Trusted by producers, associations <span class="serif"><em>and</em></span> rural banks.</h2>
+        <p class="lead reveal">From the oil mill at Ahanta West to plantations in Kumawu &mdash; across six regions of Ghana.</p>
+      </header>
+
+      <div class="clients__grid">
+        <div class="client reveal" data-cursor="card">
+          <div class="client__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-1 4-5 6-5 10a5 5 0 0010 0c0-4-4-6-5-10z" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Oil Palm Development Association of Ghana</h3>
+          <p>OPDAG &mdash; supporting the oil palm value chain from plantation through milling.</p>
+          <span class="client__tag">Agribusiness</span>
+        </div>
+        <div class="client reveal" data-cursor="card">
+          <div class="client__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6 18c0-4 3-7 6-7s6 3 6 7M12 11V6a2 2 0 114 0M10 6a2 2 0 10-4 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Poultry Farmers Association</h3>
+          <p>Funding and advisory across feed, expansion and route-to-market.</p>
+          <span class="client__tag">Livestock</span>
+        </div>
+        <div class="client reveal" data-cursor="card">
+          <div class="client__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-5 9 5M5 9v9h14V9M9 18v-5h6v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Ahantaman Rural Bank PLC</h3>
+          <p>Our financial partner &mdash; co-structuring affordable credit for clients.</p>
+          <span class="client__tag">Financial Partner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section class="section team" id="team">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow reveal">Leadership</span>
+        <h2 class="h2 reveal">Banking depth meets <span class="serif"><em>international</em></span> consulting.</h2>
+      </header>
+
+      <div class="team__grid">
+        <article class="member reveal" data-cursor="card">
+          <div class="member__visual member__visual--a">
+            <span class="member__init">DA</span>
+            <div class="member__ring"></div>
+          </div>
+          <div class="member__body">
+            <h3>Dorothy Anna Arthur</h3>
+            <p class="member__role">Co-Founder &middot; Business Sales Lead, Absa Bank Ghana</p>
+            <p class="member__bio">BSc Banking &amp; Finance, Perez University College, Winneba (2013). Leads client engagement and credit structuring at AD Financial Consult.</p>
+            <div class="member__meta">
+              <a href="mailto:dorothyannaarthur@ymail.com" data-cursor="link">
+                <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6"/></svg>
+                dorothyannaarthur@ymail.com
+              </a>
+              <a href="tel:+233260691420" data-cursor="link">
+                <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M5 4h3l2 5-3 2a12 12 0 006 6l2-3 5 2v3a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                +233 260 691 420
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="member reveal" data-cursor="card">
+          <div class="member__visual member__visual--b">
+            <span class="member__init">AB</span>
+            <div class="member__ring"></div>
+          </div>
+          <div class="member__body">
+            <h3>Augustine Biney-Quansah</h3>
+            <p class="member__role">Co-Founder &middot; US-based Business Consultant</p>
+            <p class="member__bio">MS in Project Management, St. Rose College, Albany, NY. Over two decades in consultancy &mdash; experience at UNDP, USAID and ECOWAS.</p>
+            <div class="member__meta">
+              <a href="mailto:bineyquansahaugustine@gmail.com" data-cursor="link">
+                <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6"/></svg>
+                bineyquansahaugustine@gmail.com
+              </a>
+              <a href="tel:+15184967834" data-cursor="link">
+                <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M5 4h3l2 5-3 2a12 12 0 006 6l2-3 5 2v3a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                +1 (518) 496-7834
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <header class="section__head">
+        <span class="eyebrow reveal">In the field</span>
+        <h2 class="h2 reveal">Across <span class="serif"><em>six</em></span> regions of Ghana.</h2>
+        <p class="lead reveal">Training sessions, plantation visits and oil mills &mdash; this is what the work actually looks like.</p>
+      </header>
+
+      <div class="gallery__grid">
+        <figure class="g-item g-item--hero reveal" data-cursor="play">
+          <video muted loop playsinline preload="metadata" poster="assets/images/session-juaben.jpg" data-autohover>
+            <source src="assets/videos/session-juaben.mp4" type="video/mp4" />
+          </video>
+          <button class="g-play" aria-label="Play" type="button">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg>
+          </button>
+          <figcaption>
+            <span class="g-tag">Featured &middot; Session</span>
+            <strong>Training session with oil palm members</strong>
+            <em>Juaben-Effiduase District &middot; Ashanti</em>
+          </figcaption>
+        </figure>
+
+        <figure class="g-item reveal" data-cursor="play">
+          <video muted loop playsinline preload="metadata" data-autohover>
+            <source src="assets/videos/plantation-kumawu.mp4" type="video/mp4" />
+          </video>
+          <button class="g-play" aria-label="Play" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg></button>
+          <figcaption>
+            <span class="g-tag">Plantation visit</span>
+            <strong>Client&rsquo;s oil palm plantation</strong>
+            <em>Kumawu &middot; Ashanti</em>
+          </figcaption>
+        </figure>
+
+        <figure class="g-item reveal" data-cursor="play">
+          <video muted loop playsinline preload="metadata" data-autohover>
+            <source src="assets/videos/oil-mill-ahanta.mp4" type="video/mp4" />
+          </video>
+          <button class="g-play" aria-label="Play" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg></button>
+          <figcaption>
+            <span class="g-tag">Oil mill</span>
+            <strong>Visit to an oil mill</strong>
+            <em>Ahanta West &middot; Western</em>
+          </figcaption>
+        </figure>
+
+        <figure class="g-item reveal" data-cursor="card">
+          <img src="assets/images/session-juaben.jpg" alt="Members at training session" />
+          <figcaption>
+            <span class="g-tag">Members</span>
+            <strong>Engagement session in attendance</strong>
+            <em>Juaben-Effiduase</em>
+          </figcaption>
+        </figure>
+
+        <figure class="g-item reveal" data-cursor="card">
+          <img src="assets/images/session-members.jpg" alt="Members at session" />
+          <figcaption>
+            <span class="g-tag">Community</span>
+            <strong>Advisory taken to the community</strong>
+            <em>On-site engagement</em>
+          </figcaption>
+        </figure>
+
+        <figure class="g-item reveal" data-cursor="play">
+          <video muted loop playsinline preload="metadata" data-autohover>
+            <source src="assets/videos/field-visit.mp4" type="video/mp4" />
+          </video>
+          <button class="g-play" aria-label="Play" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg></button>
+          <figcaption>
+            <span class="g-tag">Field visit</span>
+            <strong>On-the-ground site visit</strong>
+            <em>With a client</em>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PULL QUOTE ============ -->
+  <section class="quote">
+    <div class="container">
+      <p class="quote__text reveal">
+        &ldquo;SMEs are <span class="serif"><em>essential</em></span> for social stability and inclusive growth &mdash; contributing to Ghana&rsquo;s GDP through domestic production and service delivery.&rdquo;
+      </p>
+      <p class="quote__attr reveal">&mdash; AD Financial Consult, on why this work matters</p>
+    </div>
+  </section>
+
+  <!-- ============ CTA / CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__copy reveal">
+        <span class="eyebrow">Let&rsquo;s talk</span>
+        <h2 class="h2">Ready to grow your business? <span class="serif"><em>We&rsquo;re ready</em></span> to help.</h2>
+        <p class="lead">Producer association, rural bank, or individual SME &mdash; reach out and we&rsquo;ll schedule a consultation.</p>
+
+        <ul class="contact__list">
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:adfinancialservices874@gmail.com" data-cursor="link">adfinancialservices874@gmail.com</a>
+          </li>
+          <li>
+            <strong>Ghana</strong>
+            <a href="tel:+233260691420" data-cursor="link">+233 260 691 420</a> &nbsp;/&nbsp; <a href="tel:+233202177717" data-cursor="link">+233 202 177 717</a>
+          </li>
+          <li>
+            <strong>USA</strong>
+            <a href="tel:+15184967834" data-cursor="link">+1 (518) 496-7834</a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact__form reveal" onsubmit="event.preventDefault(); this.querySelector('.form__msg').classList.add('is-on');">
+        <label>
+          <span>Your name</span>
+          <input type="text" required placeholder="e.g. Kwame Mensah" />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" required placeholder="you@business.com" />
+        </label>
+        <label>
+          <span>What do you need help with?</span>
+          <textarea rows="4" required placeholder="A short note about your business and what you&rsquo;re looking for."></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary" data-cursor="magnet">
+          <span>Send message</span>
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form__msg">Thanks &mdash; we&rsquo;ll be in touch shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/images/logo.png" alt="AD Financial Consult" />
+          <div>
+            <strong>AD Financial Consult</strong>
+            <span>Funding &middot; Advisory &middot; Growth</span>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <a href="#about" data-cursor="link">About</a>
+          <a href="#services" data-cursor="link">Services</a>
+          <a href="#approach" data-cursor="link">Approach</a>
+          <a href="#team" data-cursor="link">Team</a>
+          <a href="#contact" data-cursor="link">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="yr"></span> AD Financial Consult. All rights reserved.</p>
+        <p>Accra, Ghana &middot; Albany, NY</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
