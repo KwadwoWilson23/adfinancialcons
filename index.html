@@ -212,7 +212,7 @@
     <div class="container split">
       <div class="split__media reveal">
         <div class="frame">
-          <video autoplay muted loop playsinline poster="assets/images/session-juaben.jpg">
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/posters/field-visit.jpg">
             <source src="assets/videos/field-visit.mp4" type="video/mp4" />
           </video>
           <div class="frame__glow"></div>
@@ -480,7 +480,7 @@
 
       <div class="gallery__grid">
         <figure class="g-item g-item--hero reveal" data-cursor="play">
-          <video muted loop playsinline preload="metadata" poster="assets/images/session-juaben.jpg" data-autohover>
+          <video muted loop playsinline preload="none" poster="assets/posters/session-juaben.jpg" data-autohover>
             <source src="assets/videos/session-juaben.mp4" type="video/mp4" />
           </video>
           <button class="g-play" aria-label="Play" type="button">
@@ -494,7 +494,7 @@
         </figure>
 
         <figure class="g-item reveal" data-cursor="play">
-          <video muted loop playsinline preload="metadata" data-autohover>
+          <video muted loop playsinline preload="none" poster="assets/posters/plantation-kumawu.jpg" data-autohover>
             <source src="assets/videos/plantation-kumawu.mp4" type="video/mp4" />
           </video>
           <button class="g-play" aria-label="Play" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg></button>
@@ -506,7 +506,7 @@
         </figure>
 
         <figure class="g-item reveal" data-cursor="play">
-          <video muted loop playsinline preload="metadata" data-autohover>
+          <video muted loop playsinline preload="none" poster="assets/posters/oil-mill-ahanta.jpg" data-autohover>
             <source src="assets/videos/oil-mill-ahanta.mp4" type="video/mp4" />
           </video>
           <button class="g-play" aria-label="Play" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg></button>
@@ -518,7 +518,10 @@
         </figure>
 
         <figure class="g-item reveal" data-cursor="card">
-          <img src="assets/images/session-juaben.jpg" alt="Members at training session" />
+          <picture>
+            <source srcset="assets/images/session-juaben.webp" type="image/webp" />
+            <img src="assets/images/session-juaben.jpg" alt="Members at training session" loading="lazy" decoding="async" />
+          </picture>
           <figcaption>
             <span class="g-tag">Members</span>
             <strong>Engagement session in attendance</strong>
@@ -527,7 +530,10 @@
         </figure>
 
         <figure class="g-item reveal" data-cursor="card">
-          <img src="assets/images/session-members.jpg" alt="Members at session" />
+          <picture>
+            <source srcset="assets/images/session-members.webp" type="image/webp" />
+            <img src="assets/images/session-members.jpg" alt="Members at session" loading="lazy" decoding="async" />
+          </picture>
           <figcaption>
             <span class="g-tag">Community</span>
             <strong>Advisory taken to the community</strong>
@@ -536,7 +542,7 @@
         </figure>
 
         <figure class="g-item reveal" data-cursor="play">
-          <video muted loop playsinline preload="metadata" data-autohover>
+          <video muted loop playsinline preload="none" poster="assets/posters/field-visit.jpg" data-autohover>
             <source src="assets/videos/field-visit.mp4" type="video/mp4" />
           </video>
           <button class="g-play" aria-label="Play" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="currentColor"/></svg></button>
