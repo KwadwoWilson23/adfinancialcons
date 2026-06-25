@@ -14,10 +14,26 @@
   /* ---- mobile burger ---- */
   var burger = document.getElementById('burger');
   var links  = document.querySelector('.nav__links');
+  var navEl  = document.getElementById('nav');
+
+  function setMenu(open) {
+    if (!burger || !links) return;
+    burger.classList.toggle('is-open', open);
+    links.classList.toggle('is-open', open);
+    if (navEl) navEl.classList.toggle('is-menu', open);
+    document.body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
   if (burger && links) {
-    burger.addEventListener('click', function () { links.classList.toggle('is-open'); });
+    burger.setAttribute('aria-expanded', 'false');
+    burger.addEventListener('click', function () {
+      setMenu(!links.classList.contains('is-open'));
+    });
     links.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') links.classList.remove('is-open');
+      if (e.target.tagName === 'A') setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setMenu(false);
     });
   }
 
